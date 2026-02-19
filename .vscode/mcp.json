@@ -1,0 +1,11 @@
+{
+    "servers": {
+        "home-assistant-mcp": {
+            "type": "http",
+            "url": "http://${env:HOME_ASSISTANT_DOMAIN}/mcp_server/sse",
+            "headers": {
+                "Authorization": "Bearer ${env:HOME_ASSISTANT_TOKEN}",
+            }
+        }
+    }
+}
